@@ -26,6 +26,7 @@ export default function BuildPage() {
   const { t } = useI18n();
   const [famous, setFamous] = useState<FamousListResult | null>(null);
   const [picked, setPicked] = useState<string[]>([]);
+  const [draftHydrated, setDraftHydrated] = useState(false);
   const [loading, setLoading] = useState(true);
   const [building, setBuilding] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -53,6 +54,7 @@ export default function BuildPage() {
     } catch {
       /* ignore */
     }
+    setDraftHydrated(true);
 
     const ac = new AbortController();
     const timer = window.setTimeout(() => ac.abort(), 20_000);
@@ -87,8 +89,22 @@ export default function BuildPage() {
   }, [t]);
 
   useEffect(() => {
+    if (!draftHydrated) return;
     storageSet(PICKS_DRAFT_KEY, JSON.stringify(picked));
-  }, [picked]);
+  }, [picked, draftHydrated]);
+
+  useEffect(() => {
+    if (!famous) return;
+    const allowed = new Set(
+      (famous.picks ?? [])
+        .filter((p) => p.eligible)
+        .map((p) => p.symbol.toUpperCase())
+    );
+    setPicked((prev) => {
+      const next = prev.filter((s) => allowed.has(s));
+      return next.length === prev.length ? prev : next;
+    });
+  }, [famous]);
 
   const eligiblePicks = useMemo(
     () => (famous?.picks ?? []).filter((p) => p.eligible),
