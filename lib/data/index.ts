@@ -57,21 +57,21 @@ export type CompanyBlurb = { headline: string; entry: string };
 
 const DEFAULT_FAMOUS = [
   "DIS",
-  "NKE",
-  "JPM",
-  "IBM",
-  "UBER",
-  "T",
-  "CMCSA",
-  "MA",
-  "JNJ",
   "SPOT",
+  "SIRI",
   "DASH",
   "DAL",
-  "LYFT",
-  "YUM",
-  "BA",
   "LULU",
+  "URBN",
+  "JPM",
+  "ALL",
+  "JNJ",
+  "LLY",
+  "UNP",
+  "SPG",
+  "ABEV",
+  "O",
+  "VICI",
 ];
 
 function asSector(value: string | undefined): GicsSector {

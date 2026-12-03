@@ -10,8 +10,8 @@ Modes:
        python3 Builder
 
   2) You pick 1–4 anchors from the famous stocks; Builder auto-fills to 12 total (picks + auto):
-       python3 Builder --pick IBM UBER DIS
-       python3 Builder --pick JPM MA JNJ --size 12
+       python3 Builder --pick DIS JPM DASH
+       python3 Builder --pick JPM JNJ LULU --size 12
        python3 Builder --list-famous
 
 Pick mode: choose 1–4 from ``FAMOUS_STOCKS`` (≥20% upside); auto-fill rest from ≥35% universe.
@@ -54,9 +54,8 @@ DEFAULT_SHARPE_FILE = DEFAULT_FV_DIR / "all_stocks_sharpe_ratios.json"
 
 # Curated famous manual-pick list: household names with ≥ FAMOUS_MIN_UPSIDE_PCT upside at runtime.
 FAMOUS_STOCKS: tuple[str, ...] = (
-    "DIS", "NKE", "JPM", "IBM", "UBER", "T", "CMCSA",
-    "MA", "JNJ", "SPOT", "DASH", "DAL",
-    "LYFT", "YUM", "BA", "LULU",
+    "DIS", "SPOT", "SIRI", "DASH", "DAL", "LULU", "URBN",
+    "JPM", "ALL", "JNJ", "LLY", "UNP", "SPG", "ABEV", "O", "VICI",
 )
 # Well-known mega-caps kept in pool for when valuations recover above 20%.
 FAMOUS_RESERVE: tuple[str, ...] = (
@@ -65,8 +64,8 @@ FAMOUS_RESERVE: tuple[str, ...] = (
 )
 FAMOUS_CANDIDATES: tuple[str, ...] = FAMOUS_STOCKS + FAMOUS_RESERVE
 FAMOUS_MIN_UPSIDE_PCT = 20.0
-# Always allowed as manual picks even when upside is under the 20% bar.
-FAMOUS_UPSIDE_EXCEPTIONS: frozenset[str] = frozenset({"IBM", "YUM"})
+# No exceptions: famous picks must clear the 20% model-FV bar.
+FAMOUS_UPSIDE_EXCEPTIONS: frozenset[str] = frozenset()
 MAX_MANUAL_PICKS = 4
 MIN_MANUAL_PICKS = 1
 MIN_PICK_PORTFOLIO_SIZE = 2

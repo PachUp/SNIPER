@@ -1,8 +1,8 @@
 import type { Stock } from "@/lib/types";
 import type { FamousListResult } from "@/lib/builder/map";
 
-/** Always pickable even when model upside is under the 20% famous bar. */
-export const FAMOUS_UPSIDE_EXCEPTIONS = new Set(["IBM", "YUM"]);
+/** Famous picks must clear the 20% model-FV bar — no exceptions. */
+export const FAMOUS_UPSIDE_EXCEPTIONS = new Set<string>();
 
 const FAMOUS_MIN_UPSIDE_PCT = 20;
 

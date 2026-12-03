@@ -1,20 +1,20 @@
 {
   "symbols": [
     "DIS",
-    "NKE",
-    "JPM",
-    "IBM",
-    "UBER",
-    "T",
-    "CMCSA",
-    "MA",
-    "JNJ",
     "SPOT",
+    "SIRI",
     "DASH",
     "DAL",
-    "LYFT",
-    "YUM",
-    "BA",
-    "LULU"
+    "LULU",
+    "URBN",
+    "JPM",
+    "ALL",
+    "JNJ",
+    "LLY",
+    "UNP",
+    "SPG",
+    "ABEV",
+    "O",
+    "VICI"
   ]
 }
