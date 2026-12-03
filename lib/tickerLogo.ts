@@ -16,6 +16,8 @@ const TICKER_DOMAINS: Record<string, string> = {
   YUM: "yum.com",
   ROKU: "roku.com",
   LULU: "lululemon.com",
+  NKE: "nike.com",
+  JNJ: "jnj.com",
   GOOGL: "google.com",
   GOOG: "google.com",
   META: "meta.com",

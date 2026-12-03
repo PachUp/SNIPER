@@ -11,7 +11,7 @@ Modes:
 
   2) You pick 1–4 anchors from the famous stocks; Builder auto-fills to 12 total (picks + auto):
        python3 Builder --pick IBM UBER DIS
-       python3 Builder --pick JPM MA V --size 12
+       python3 Builder --pick JPM MA JNJ --size 12
        python3 Builder --list-famous
 
 Pick mode: choose 1–4 from ``FAMOUS_STOCKS`` (≥20% upside); auto-fill rest from ≥35% universe.
@@ -54,14 +54,14 @@ DEFAULT_SHARPE_FILE = DEFAULT_FV_DIR / "all_stocks_sharpe_ratios.json"
 
 # Curated famous manual-pick list: household names with ≥ FAMOUS_MIN_UPSIDE_PCT upside at runtime.
 FAMOUS_STOCKS: tuple[str, ...] = (
-    "DIS", "NFLX", "JPM", "IBM", "UBER", "T", "CMCSA",
-    "MA", "V", "SPOT", "DASH", "DAL",
-    "LYFT", "YUM", "ROKU", "LULU",
+    "DIS", "NKE", "JPM", "IBM", "UBER", "T", "CMCSA",
+    "MA", "JNJ", "SPOT", "DASH", "DAL",
+    "LYFT", "YUM", "BA", "LULU",
 )
 # Well-known mega-caps kept in pool for when valuations recover above 20%.
 FAMOUS_RESERVE: tuple[str, ...] = (
     "MSFT", "GOOG", "AMZN", "META", "NVDA", "TSLA", "KO", "F", "AMD",
-    "XOM", "CVX", "JNJ", "COST",
+    "XOM", "CVX", "COST",
 )
 FAMOUS_CANDIDATES: tuple[str, ...] = FAMOUS_STOCKS + FAMOUS_RESERVE
 FAMOUS_MIN_UPSIDE_PCT = 20.0

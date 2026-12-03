@@ -7,20 +7,20 @@ export type FamousStocksFile = {
 
 const DEFAULT_FAMOUS = [
   "DIS",
-  "NFLX",
+  "NKE",
   "JPM",
   "IBM",
   "UBER",
   "T",
   "CMCSA",
   "MA",
-  "V",
+  "JNJ",
   "SPOT",
   "DASH",
   "DAL",
   "LYFT",
   "YUM",
-  "ROKU",
+  "BA",
   "LULU",
 ];
 

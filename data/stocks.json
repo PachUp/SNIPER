@@ -75,16 +75,16 @@
     "ticker": "SLB",
     "name": "Schlumberger",
     "sector": "Energy",
-    "price": 49.42,
+    "price": 49.91,
     "fairValue": 62.08,
-    "upsidePct": 25.6,
+    "upsidePct": 24.4,
     "beta": 1.42,
     "sharpe": 0.82,
     "reasoning": "Schlumberger provides oilfield services, equipment, and digital solutions to energy companies globally.",
     "levels": {
-      "ep": 49.42,
+      "ep": 49.91,
       "tp": 62.08,
-      "sl": 44.48
+      "sl": 44.92
     },
     "alternatives": [
       "XOM",
@@ -123,16 +123,16 @@
     "ticker": "NUE",
     "name": "Nucor",
     "sector": "Materials",
-    "price": 258.87,
+    "price": 258.73,
     "fairValue": 305.45,
-    "upsidePct": 18,
+    "upsidePct": 18.1,
     "beta": 1.25,
     "sharpe": 0.95,
     "reasoning": "Nucor produces steel and steel products using electric-arc furnaces across the United States.",
     "levels": {
-      "ep": 258.87,
+      "ep": 258.73,
       "tp": 305.45,
-      "sl": 232.98
+      "sl": 232.86
     },
     "alternatives": [
       "LIN",
@@ -171,16 +171,16 @@
     "ticker": "NEM",
     "name": "Newmont",
     "sector": "Materials",
-    "price": 105.56,
+    "price": 108.26,
     "fairValue": 149.53,
-    "upsidePct": 41.7,
+    "upsidePct": 38.1,
     "beta": 0.48,
     "sharpe": 0.7,
     "reasoning": "Cash flow jumped $2.6B → $7.3B — profits up about 1961%; #2 growth rank of 11 in Gold.",
     "levels": {
-      "ep": 105.56,
+      "ep": 108.26,
       "tp": 149.53,
-      "sl": 95
+      "sl": 97.43
     },
     "alternatives": [
       "LIN",
@@ -243,16 +243,16 @@
     "ticker": "UNP",
     "name": "Union Pacific",
     "sector": "Industrials",
-    "price": 299.06,
+    "price": 303.54,
     "fairValue": 385.47,
-    "upsidePct": 28.9,
+    "upsidePct": 27,
     "beta": 0.99,
     "sharpe": 1,
     "reasoning": "~31% below our fair value.",
     "levels": {
-      "ep": 299.06,
+      "ep": 303.54,
       "tp": 385.47,
-      "sl": 269.15
+      "sl": 273.19
     },
     "alternatives": [
       "CAT",
@@ -291,16 +291,16 @@
     "ticker": "AMZN",
     "name": "Amazon",
     "sector": "Consumer Discretionary",
-    "price": 258.74,
+    "price": 262.47,
     "fairValue": 279.5,
-    "upsidePct": 8,
+    "upsidePct": 6.5,
     "beta": 1.38,
     "sharpe": 1.25,
     "reasoning": "AWS cloud growth plus tighter retail costs are the twin earnings drivers — AI capacity spend is the overhang, not the demand — cash flow jumped $-14.7B → $7.7B; profits up about 475%; top-half growth (#3/12) in Specialty Retail.",
     "levels": {
-      "ep": 258.74,
+      "ep": 262.47,
       "tp": 279.5,
-      "sl": 232.87
+      "sl": 236.22
     },
     "alternatives": [
       "HD",
@@ -542,16 +542,16 @@
     "ticker": "UNH",
     "name": "UnitedHealth",
     "sector": "Health Care",
-    "price": 355.13,
-    "fairValue": 477.5,
-    "upsidePct": 34.5,
+    "price": 359.25,
+    "fairValue": 478.57,
+    "upsidePct": 33.2,
     "beta": 0.75,
     "sharpe": 1.05,
     "reasoning": "UnitedHealth provides health insurance and healthcare services through UnitedHealthcare and Optum.",
     "levels": {
-      "ep": 355.13,
-      "tp": 477.5,
-      "sl": 319.62
+      "ep": 359.25,
+      "tp": 478.57,
+      "sl": 323.33
     },
     "alternatives": [
       "JNJ",
@@ -567,16 +567,16 @@
     "ticker": "JNJ",
     "name": "Johnson & Johnson",
     "sector": "Health Care",
-    "price": 270.96,
+    "price": 267.53,
     "fairValue": 363.6,
-    "upsidePct": 34.2,
+    "upsidePct": 35.9,
     "beta": 0.26,
     "sharpe": 0.98,
     "reasoning": "Profits up about 49%.",
     "levels": {
-      "ep": 270.96,
+      "ep": 267.53,
       "tp": 363.6,
-      "sl": 243.86
+      "sl": 240.78
     },
     "alternatives": [
       "UNH",
@@ -592,16 +592,16 @@
     "ticker": "LLY",
     "name": "Eli Lilly",
     "sector": "Health Care",
-    "price": 1394.74,
+    "price": 1412.33,
     "fairValue": 1830.45,
-    "upsidePct": 31.2,
+    "upsidePct": 29.6,
     "beta": 0.5,
     "sharpe": 1.4,
     "reasoning": "Cash flow jumped $5.4B → $9.0B — #1 growth rank of 8 in Drug Manufacturers - General; profits up about 230%.",
     "levels": {
-      "ep": 1394.74,
+      "ep": 1412.33,
       "tp": 1830.45,
-      "sl": 1255.26
+      "sl": 1271.1
     },
     "alternatives": [
       "UNH",
@@ -617,16 +617,16 @@
     "ticker": "PFE",
     "name": "Pfizer",
     "sector": "Health Care",
-    "price": 28.59,
+    "price": 28.61,
     "fairValue": 32.43,
     "upsidePct": 13.4,
     "beta": 0.65,
     "sharpe": 0.55,
     "reasoning": "Pfizer develops and commercializes vaccines and prescription medicines globally.",
     "levels": {
-      "ep": 28.59,
+      "ep": 28.61,
       "tp": 32.43,
-      "sl": 25.73
+      "sl": 25.75
     },
     "alternatives": [
       "UNH",
@@ -642,16 +642,16 @@
     "ticker": "ABBV",
     "name": "AbbVie",
     "sector": "Health Care",
-    "price": 290.98,
+    "price": 286.2,
     "fairValue": 316.87,
-    "upsidePct": 8.9,
+    "upsidePct": 10.7,
     "beta": 0.68,
     "sharpe": 1,
     "reasoning": "AbbVie develops and markets specialty pharmaceuticals including immunology and oncology therapies.",
     "levels": {
-      "ep": 290.98,
+      "ep": 286.2,
       "tp": 316.87,
-      "sl": 261.88
+      "sl": 257.58
     },
     "alternatives": [
       "UNH",
@@ -667,16 +667,16 @@
     "ticker": "JPM",
     "name": "JPMorgan Chase",
     "sector": "Financials",
-    "price": 322.31,
+    "price": 325.1,
     "fairValue": 436.35,
-    "upsidePct": 35.4,
+    "upsidePct": 34.2,
     "beta": 1.04,
     "sharpe": 1.12,
     "reasoning": "Interest income is holding up as the Fed stays on hold, and deal fees are recovering — JPMorgan still looks like the strongest big bank this cycle — profits up about 51%; ~43% below our fair value; cash flow up $78.1B → $100.9B.",
     "levels": {
-      "ep": 322.31,
+      "ep": 325.1,
       "tp": 436.35,
-      "sl": 290.08
+      "sl": 292.59
     },
     "alternatives": [
       "BAC",
@@ -717,16 +717,16 @@
     "ticker": "GS",
     "name": "Goldman Sachs",
     "sector": "Financials",
-    "price": 830.53,
+    "price": 846.95,
     "fairValue": 1253.69,
-    "upsidePct": 51,
+    "upsidePct": 48,
     "beta": 1.31,
     "sharpe": 0.95,
     "reasoning": "Profits up about 53% — ~19% below our fair value; cash flow slipped $1.6B → $-47.2B.",
     "levels": {
-      "ep": 830.53,
+      "ep": 846.95,
       "tp": 1253.69,
-      "sl": 747.48
+      "sl": 762.26
     },
     "alternatives": [
       "JPM",
@@ -767,16 +767,16 @@
     "ticker": "MA",
     "name": "Mastercard",
     "sector": "Financials",
-    "price": 663.77,
+    "price": 672.19,
     "fairValue": 797.78,
-    "upsidePct": 20.2,
+    "upsidePct": 18.7,
     "beta": 0.83,
     "sharpe": 1.32,
     "reasoning": "Payments stocks watch consumer spending into busy earnings week — cash flow jumped $8.6B → $16.9B; #1 growth rank of 9 in Credit Services; profits up about 51%.",
     "levels": {
-      "ep": 663.77,
+      "ep": 672.19,
       "tp": 797.78,
-      "sl": 597.39
+      "sl": 604.97
     },
     "alternatives": [
       "JPM",
@@ -843,16 +843,16 @@
     "name": "Salesforce",
     "sector": "Information Technology",
     "industry": "Software - Application",
-    "price": 193.56,
+    "price": 192.37,
     "fairValue": 276.45,
-    "upsidePct": 42.8,
+    "upsidePct": 43.7,
     "beta": 1.28,
     "sharpe": 0.95,
     "reasoning": "Enterprise CRM leader with sticky subscriptions — watch AI (Agentforce) attach rates and margin expansion versus cloud spend growth.",
     "levels": {
-      "ep": 193.56,
+      "ep": 192.37,
       "tp": 276.45,
-      "sl": 174.2
+      "sl": 173.13
     },
     "alternatives": [
       "MSFT",
@@ -1042,16 +1042,16 @@
     "ticker": "T",
     "name": "AT&T",
     "sector": "Communication Services",
-    "price": 23.1,
+    "price": 23.05,
     "fairValue": 29.43,
-    "upsidePct": 27.4,
+    "upsidePct": 27.7,
     "beta": 0.54,
     "sharpe": 0.7,
     "reasoning": "Wireless and fiber cash paid for a bigger stock buyback — about $10B after a clean earnings beat — so more cash is going back to owners — cheaper than peers at 7× earnings vs 10× median; profits up about 373%; ~34% below our fair value.",
     "levels": {
-      "ep": 23.1,
+      "ep": 23.05,
       "tp": 29.43,
-      "sl": 20.79
+      "sl": 20.75
     },
     "alternatives": [
       "GOOGL",
@@ -1139,16 +1139,16 @@
     "ticker": "AEP",
     "name": "American Electric Power",
     "sector": "Utilities",
-    "price": 127.02,
+    "price": 130.29,
     "fairValue": 143.88,
-    "upsidePct": 13.3,
+    "upsidePct": 10.4,
     "beta": 0.57,
     "sharpe": 0.88,
     "reasoning": "Cash flow jumped $-1.9B → $6.8B — #3 growth rank of 17 in Utilities - Regulated Electric; profits up about 55%.",
     "levels": {
-      "ep": 127.02,
+      "ep": 130.29,
       "tp": 143.88,
-      "sl": 114.32
+      "sl": 117.26
     },
     "alternatives": [
       "NEE",
@@ -1163,16 +1163,16 @@
     "ticker": "PLD",
     "name": "Prologis",
     "sector": "Real Estate",
-    "price": 126.68,
+    "price": 127.99,
     "fairValue": 153.57,
-    "upsidePct": 21.2,
+    "upsidePct": 20,
     "beta": 1.05,
     "sharpe": 0.85,
     "reasoning": "Prologis owns and operates logistics real estate used by e-commerce and supply-chain customers worldwide.",
     "levels": {
-      "ep": 126.68,
+      "ep": 127.99,
       "tp": 153.57,
-      "sl": 114.01
+      "sl": 115.19
     },
     "alternatives": [
       "AMT",
@@ -1211,16 +1211,16 @@
     "ticker": "O",
     "name": "Realty Income",
     "sector": "Real Estate",
-    "price": 59.62,
+    "price": 59.34,
     "fairValue": 90.53,
-    "upsidePct": 51.9,
+    "upsidePct": 52.6,
     "beta": 0.8,
     "sharpe": 0.78,
     "reasoning": "Cash flow jumped $1.3B → $3.9B — #1 growth rank of 6 in REIT - Retail; ~52% below our fair value.",
     "levels": {
-      "ep": 59.62,
+      "ep": 59.34,
       "tp": 90.53,
-      "sl": 53.66
+      "sl": 53.41
     },
     "alternatives": [
       "PLD",
@@ -1235,16 +1235,16 @@
     "ticker": "SPG",
     "name": "Simon Property Group",
     "sector": "Real Estate",
-    "price": 233.24,
+    "price": 230.68,
     "fairValue": 309.85,
-    "upsidePct": 32.8,
+    "upsidePct": 34.3,
     "beta": 1.4,
     "sharpe": 0.72,
     "reasoning": "Cheaper than peers at 16× earnings vs 34× median — profits up about 116%.",
     "levels": {
-      "ep": 233.24,
+      "ep": 230.68,
       "tp": 309.85,
-      "sl": 209.92
+      "sl": 207.61
     },
     "alternatives": [
       "PLD",
@@ -1283,16 +1283,16 @@
     "ticker": "UBER",
     "name": "Uber Technologies",
     "sector": "Industrials",
-    "price": 65.84,
+    "price": 66.13,
     "fairValue": 116.29,
-    "upsidePct": 76.6,
+    "upsidePct": 75.9,
     "beta": 1.21,
     "sharpe": 0.88,
     "reasoning": "Ride and delivery fees are rising, and the Delivery Hero bid would grow Uber Eats in Europe if regulators clear it — cheaper than peers at 18× earnings vs 37× median; cash flow jumped $-743M → $9.8B; #2 growth rank of 27 in Software - Application.",
     "levels": {
-      "ep": 65.84,
+      "ep": 66.13,
       "tp": 116.29,
-      "sl": 59.26
+      "sl": 59.52
     },
     "alternatives": [
       "LYFT",
@@ -1331,16 +1331,16 @@
     "ticker": "SPOT",
     "name": "Spotify",
     "sector": "Communication Services",
-    "price": 622.55,
+    "price": 634.8,
     "fairValue": 787.65,
-    "upsidePct": 26.5,
+    "upsidePct": 24.1,
     "beta": 1.7,
     "sharpe": 0.8,
     "reasoning": "Higher prices for Premium users and better margins show Spotify can earn more from listening without only chasing new subscribers — cash flow jumped $276M → $2.9B; profits up about 5118%; #2 growth rank of 7 in Internet Content & Information.",
     "levels": {
-      "ep": 622.55,
+      "ep": 634.8,
       "tp": 787.65,
-      "sl": 560.29
+      "sl": 571.32
     },
     "alternatives": [
       "NFLX",
@@ -1355,16 +1355,16 @@
     "ticker": "DASH",
     "name": "DoorDash",
     "sector": "Consumer Discretionary",
-    "price": 168.12,
+    "price": 175.69,
     "fairValue": 253.46,
-    "upsidePct": 50.8,
+    "upsidePct": 44.3,
     "beta": 1.93,
     "sharpe": 0.75,
     "reasoning": "More restaurants and more ads on the app are lifting profits as people keep ordering food online — cash flow jumped $455M → $2.2B; profits up about 517%; ~59% below our fair value.",
     "levels": {
-      "ep": 168.12,
+      "ep": 175.69,
       "tp": 253.46,
-      "sl": 151.31
+      "sl": 158.12
     },
     "alternatives": [
       "UBER",
@@ -1475,16 +1475,16 @@
     "ticker": "LULU",
     "name": "Lululemon",
     "sector": "Consumer Discretionary",
-    "price": 101.06,
+    "price": 103.91,
     "fairValue": 152.27,
-    "upsidePct": 50.7,
+    "upsidePct": 46.5,
     "beta": 0.9,
     "sharpe": 0.95,
     "reasoning": "Lululemon was downgraded after growth looked slower — cheaper than peers at 9× earnings vs 30× median; profits up about 85%; ~44% below our fair value.",
     "levels": {
-      "ep": 101.06,
+      "ep": 103.91,
       "tp": 152.27,
-      "sl": 90.95
+      "sl": 93.52
     },
     "alternatives": [
       "NKE",
@@ -1539,16 +1539,16 @@
     "ticker": "AMH",
     "name": "American Homes 4 Rent",
     "sector": "Real Estate",
-    "price": 32.74,
+    "price": 33.17,
     "fairValue": 39.81,
-    "upsidePct": 21.6,
+    "upsidePct": 20,
     "beta": 0.81,
     "sharpe": -0.68,
     "reasoning": "Cash flow jumped $473M → $746M — ~63% below our fair value; profits up about 66%.",
     "levels": {
-      "ep": 32.74,
+      "ep": 33.17,
       "tp": 39.81,
-      "sl": 29.47
+      "sl": 29.85
     },
     "alternatives": [],
     "business": "American Homes 4 Rent owns and leases single-family rental homes across the United States.",
@@ -1579,16 +1579,16 @@
     "ticker": "BAP",
     "name": "Credicorp",
     "sector": "Financials",
-    "price": 363.67,
+    "price": 357,
     "fairValue": 629.32,
-    "upsidePct": 73,
+    "upsidePct": 76.3,
     "beta": 0.89,
     "sharpe": 1.728,
     "reasoning": "Cash flow jumped $3.3B → $7.7B — ~74% below our fair value; #3 growth rank of 32 in Banks - Regional.",
     "levels": {
-      "ep": 363.67,
+      "ep": 357,
       "tp": 629.32,
-      "sl": 327.3
+      "sl": 321.3
     },
     "alternatives": [],
     "business": "Credicorp is Peru's largest financial holding company, operating universal banking, insurance, and microfinance businesses.",
@@ -1719,16 +1719,16 @@
     "ticker": "TIGO",
     "name": "Millicom",
     "sector": "Communication Services",
-    "price": 81.25,
+    "price": 83.5,
     "fairValue": 160.92,
-    "upsidePct": 98.1,
+    "upsidePct": 92.7,
     "beta": 0.86,
     "sharpe": 3.762,
     "reasoning": "Cash flow jumped $48M → $1.2B — profits up about 1430%; ~65% below our fair value.",
     "levels": {
-      "ep": 81.25,
+      "ep": 83.5,
       "tp": 160.92,
-      "sl": 73.13
+      "sl": 75.15
     },
     "alternatives": [],
     "business": "Millicom (Tigo) provides mobile, broadband, and pay-TV services across Latin America.",
@@ -1819,17 +1819,17 @@
     "ticker": "BA",
     "name": "Boeing",
     "sector": "Industrials",
-    "price": 171.02,
+    "price": 172.9,
     "fairValue": 240.4,
-    "upsidePct": 40.6,
+    "upsidePct": 39,
     "beta": 1.35,
     "sharpe": 0,
     "business": "Boeing designs and builds commercial airplanes, defense systems, and space vehicles.",
     "reasoning": "737 MAX deliveries and defense cash are the recovery spine — hitting production targets is what rebuilds trust in Boeing's earnings.",
     "levels": {
-      "ep": 171.02,
+      "ep": 172.9,
       "tp": 240.4,
-      "sl": 153.92
+      "sl": 155.61
     },
     "alternatives": [],
     "industry": "Aerospace & Defense",
@@ -1839,17 +1839,17 @@
     "ticker": "HAL",
     "name": "Halliburton",
     "sector": "Energy",
-    "price": 32.44,
+    "price": 32.26,
     "fairValue": 43.25,
-    "upsidePct": 33.3,
+    "upsidePct": 34.1,
     "beta": 1.4,
     "sharpe": 0,
     "business": "Halliburton provides oilfield services and equipment for drilling, completions, and production worldwide.",
     "reasoning": "When oil is high, oilfield work picks up; Halliburton's international mix helps if US fracking slows. there's also a 750m Venezuelan debt to HAL which would be most likely collected and added to free cash flow when the US would make an entry and take some of the oilfields they abandoned in 2008 for peace which no longer exits under current regime.",
     "levels": {
-      "ep": 32.44,
+      "ep": 32.26,
       "tp": 43.25,
-      "sl": 29.2
+      "sl": 29.03
     },
     "alternatives": [],
     "industry": "Oil & Gas Equipment & Services",
@@ -1940,17 +1940,17 @@
     "name": "Software - Application",
     "sector": "Information Technology",
     "industry": "Software - Application",
-    "price": 46.41,
+    "price": 49.51,
     "fairValue": 77.15,
-    "upsidePct": 66.2,
+    "upsidePct": 55.8,
     "beta": 0.79,
     "sharpe": -0.51,
     "business": "Dynatrace sells AI-powered software observability that monitors application performance and cloud infrastructure for enterprises.",
     "reasoning": "Cash flow jumped $206M → $433M — ~73% below our fair value; profits up about 822%.",
     "levels": {
-      "ep": 46.41,
+      "ep": 49.51,
       "tp": 77.15,
-      "sl": 41.77
+      "sl": 44.56
     },
     "alternatives": [],
     "sortino": -0.671
@@ -1980,17 +1980,17 @@
     "name": "Packaged Foods",
     "sector": "Consumer Staples",
     "industry": "Packaged Foods",
-    "price": 28.94,
+    "price": 29.36,
     "fairValue": 44.88,
-    "upsidePct": 55.1,
+    "upsidePct": 52.9,
     "beta": 0.48,
     "sharpe": -1.395,
     "business": "Pilgrim's Pride raises, processes, and sells chicken and prepared poultry products globally.",
     "reasoning": "Cheaper than peers at 8× earnings vs 16× median — cash flow jumped $-55M → $661M; #2 growth rank of 7 in Packaged Foods.",
     "levels": {
-      "ep": 28.94,
+      "ep": 29.36,
       "tp": 44.88,
-      "sl": 26.05
+      "sl": 26.42
     },
     "alternatives": [],
     "sortino": -1.795
@@ -2000,17 +2000,17 @@
     "name": "Health Information Services",
     "sector": "Health Care",
     "industry": "Health Information Services",
-    "price": 66.22,
+    "price": 67.64,
     "fairValue": 79.67,
-    "upsidePct": 20.3,
+    "upsidePct": 17.8,
     "beta": 1.72,
     "sharpe": 3.915,
     "business": "BrightSpring Health Group delivers home- and community-based healthcare, pharmacy, and behavioral health services in the United States.",
     "reasoning": "Cash flow jumped $211M → $395M — ~79% below our fair value; profits up about 618%.",
     "levels": {
-      "ep": 66.22,
+      "ep": 67.64,
       "tp": 79.67,
-      "sl": 59.6
+      "sl": 60.88
     },
     "alternatives": [],
     "sortino": 6.132
@@ -2060,17 +2060,17 @@
     "name": "Banks - Regional",
     "sector": "Financials",
     "industry": "Banks - Regional",
-    "price": 83.83,
+    "price": 82.3,
     "fairValue": 119.69,
-    "upsidePct": 42.8,
+    "upsidePct": 45.4,
     "beta": 0.69,
     "sharpe": 2.106,
     "business": "Grupo Aval's Bancolombia is Colombia's largest bank, serving retail and corporate customers nationwide.",
     "reasoning": "Cheaper than peers at 9× earnings vs 13× median — cash flow jumped $4417.0B → $11210.7B; ~42% below our fair value.",
     "levels": {
-      "ep": 83.83,
+      "ep": 82.3,
       "tp": 119.69,
-      "sl": 75.45
+      "sl": 74.07
     },
     "alternatives": []
   },
@@ -2079,17 +2079,17 @@
     "name": "Credit Services",
     "sector": "Financials",
     "industry": "Credit Services",
-    "price": 10.91,
+    "price": 10.89,
     "fairValue": 17.96,
-    "upsidePct": 64.6,
+    "upsidePct": 64.9,
     "beta": 0.7,
     "sharpe": -1.171,
     "business": "Blue Owl Capital Corporation is a business development company that lends to and invests in middle-market private companies.",
     "reasoning": "Cheaper than peers at 16× earnings vs 26× median — cash flow jumped $-1.2B → $1.7B; ~68% below our fair value.",
     "levels": {
-      "ep": 10.91,
+      "ep": 10.89,
       "tp": 17.96,
-      "sl": 9.82
+      "sl": 9.8
     },
     "alternatives": []
   },
@@ -2117,17 +2117,17 @@
     "name": "Utilities - Regulated Water",
     "sector": "Utilities",
     "industry": "Utilities - Regulated Water",
-    "price": 5.41,
+    "price": 5.23,
     "fairValue": 8.4,
-    "upsidePct": 55.3,
+    "upsidePct": 60.6,
     "beta": 0.19,
     "sharpe": 1.054,
     "business": "Sabesp provides regulated water supply and sanitation services to São Paulo, Brazil.",
     "reasoning": "Cash flow jumped $3.9B → $7.9B — profits up about 166%; ~46% below our fair value.",
     "levels": {
-      "ep": 5.41,
+      "ep": 5.23,
       "tp": 8.4,
-      "sl": 4.87
+      "sl": 4.71
     },
     "alternatives": []
   },
@@ -2136,17 +2136,17 @@
     "name": "Entertainment",
     "sector": "Communication Services",
     "industry": "Entertainment",
-    "price": 32.5,
+    "price": 33.33,
     "fairValue": 50.23,
-    "upsidePct": 54.6,
+    "upsidePct": 50.7,
     "beta": 0.86,
     "sharpe": 0.772,
     "business": "Sirius XM broadcasts satellite and streaming audio entertainment, including music, talk, and podcasts, across North America.",
     "reasoning": "Cheaper than peers at 12× earnings vs 27× median — ~58% below our fair value.",
     "levels": {
-      "ep": 32.5,
+      "ep": 33.33,
       "tp": 50.23,
-      "sl": 29.25
+      "sl": 30
     },
     "alternatives": []
   },
@@ -2231,7 +2231,7 @@
     "name": "Oil & Gas Drilling",
     "sector": "Energy",
     "industry": "Oil & Gas Drilling",
-    "price": 39.86,
+    "price": 39.85,
     "fairValue": 64.21,
     "upsidePct": 61.1,
     "beta": 1.01,
@@ -2239,7 +2239,7 @@
     "business": "NE operates in Oil & Gas Drilling.",
     "reasoning": "Cash flow jumped $-163M → $432M — ~34% below our fair value.",
     "levels": {
-      "ep": 39.86,
+      "ep": 39.85,
       "tp": 64.21,
       "sl": 35.87
     },
@@ -2269,17 +2269,17 @@
     "name": "Metal Fabrication",
     "sector": "Industrials",
     "industry": "Metal Fabrication",
-    "price": 127.74,
+    "price": 132.65,
     "fairValue": 242.68,
-    "upsidePct": 90,
+    "upsidePct": 82.9,
     "beta": 1.16,
     "sharpe": 1.688,
     "business": "AZZ provides hot-dip galvanizing and metal coating services that protect steel from corrosion.",
     "reasoning": "Cheaper than peers at 22× earnings vs 58× median — cash flow jumped $58M → $445M; profits up about 845%.",
     "levels": {
-      "ep": 127.74,
+      "ep": 132.65,
       "tp": 242.68,
-      "sl": 114.97
+      "sl": 119.39
     },
     "alternatives": []
   },
@@ -2288,17 +2288,17 @@
     "name": "Beverages - Brewers",
     "sector": "Consumer Staples",
     "industry": "Beverages - Brewers",
-    "price": 2.84,
+    "price": 2.78,
     "fairValue": 4.63,
-    "upsidePct": 63.2,
+    "upsidePct": 66.7,
     "beta": 0.23,
     "sharpe": 0.879,
     "business": "ABEV operates in Beverages - Brewers.",
     "reasoning": "Cash flow up $15.2B → $19.9B.",
     "levels": {
-      "ep": 2.84,
+      "ep": 2.78,
       "tp": 4.63,
-      "sl": 2.56
+      "sl": 2.5
     },
     "alternatives": []
   },
@@ -2307,17 +2307,17 @@
     "name": "REIT - Industrial",
     "sector": "Real Estate",
     "industry": "REIT - Industrial",
-    "price": 65.82,
+    "price": 65.03,
     "fairValue": 114.85,
-    "upsidePct": 74.5,
+    "upsidePct": 76.6,
     "beta": 1.08,
     "sharpe": 0.484,
     "business": "Terreno Realty owns and leases industrial warehouses and logistics properties near major U.S. coastal ports.",
     "reasoning": "Cheaper than peers at 18× earnings vs 32× median — cash flow jumped $81M → $208M; #2 growth rank of 6 in REIT - Industrial.",
     "levels": {
-      "ep": 65.82,
+      "ep": 65.03,
       "tp": 114.85,
-      "sl": 59.24
+      "sl": 58.53
     },
     "alternatives": []
   },
@@ -2326,17 +2326,17 @@
     "name": "Agricultural Inputs",
     "sector": "Materials",
     "industry": "Agricultural Inputs",
-    "price": 8.12,
+    "price": 8.16,
     "fairValue": 12.25,
-    "upsidePct": 50.9,
+    "upsidePct": 50.1,
     "beta": 0.68,
     "sharpe": 0.275,
     "business": "CTVA operates in Agricultural Inputs.",
     "reasoning": "Cash flow up $2.2B → $2.8B — trades rich at 51× earnings vs 14× peers.",
     "levels": {
-      "ep": 8.12,
+      "ep": 8.16,
       "tp": 12.25,
-      "sl": 7.31
+      "sl": 7.34
     },
     "alternatives": []
   },
@@ -2345,7 +2345,7 @@
     "name": "Insurance - Property & Casualty",
     "sector": "Financials",
     "industry": "Insurance - Property & Casualty",
-    "price": 265.95,
+    "price": 265.93,
     "fairValue": 488.21,
     "upsidePct": 83.6,
     "beta": 0.22,
@@ -2353,9 +2353,9 @@
     "business": "The Allstate Corporation sells auto, home, and specialty insurance through agents and direct channels.",
     "reasoning": "Cheaper than peers at 6× earnings vs 13× median — cash flow jumped $4.8B → $9.9B; profits up about 966%.",
     "levels": {
-      "ep": 265.95,
+      "ep": 265.93,
       "tp": 488.21,
-      "sl": 239.36
+      "sl": 239.34
     },
     "alternatives": []
   }

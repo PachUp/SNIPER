@@ -57,20 +57,20 @@ export type CompanyBlurb = { headline: string; entry: string };
 
 const DEFAULT_FAMOUS = [
   "DIS",
-  "NFLX",
+  "NKE",
   "JPM",
   "IBM",
   "UBER",
   "T",
   "CMCSA",
   "MA",
-  "V",
+  "JNJ",
   "SPOT",
   "DASH",
   "DAL",
   "LYFT",
   "YUM",
-  "ROKU",
+  "BA",
   "LULU",
 ];
 
