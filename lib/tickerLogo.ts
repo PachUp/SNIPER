@@ -27,6 +27,8 @@ const TICKER_DOMAINS: Record<string, string> = {
   ABEV: "ambev.com.br",
   O: "realtyincome.com",
   VICI: "viciproperties.com",
+  GE: "ge.com",
+  UNH: "unitedhealthgroup.com",
   GOOGL: "google.com",
   GOOG: "google.com",
   META: "meta.com",

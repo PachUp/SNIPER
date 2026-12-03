@@ -54,8 +54,8 @@ DEFAULT_SHARPE_FILE = DEFAULT_FV_DIR / "all_stocks_sharpe_ratios.json"
 
 # Curated famous manual-pick list: household names with ≥ FAMOUS_MIN_UPSIDE_PCT upside at runtime.
 FAMOUS_STOCKS: tuple[str, ...] = (
-    "DIS", "SPOT", "SIRI", "DASH", "DAL", "LULU", "URBN",
-    "JPM", "ALL", "JNJ", "LLY", "UNP", "SPG", "ABEV", "O", "VICI",
+    "DIS", "NKE", "UBER", "T", "CMCSA", "JPM", "JNJ", "SPOT",
+    "DASH", "DAL", "LULU", "BA", "LLY", "ALL", "GE", "UNH",
 )
 # Well-known mega-caps kept in pool for when valuations recover above 20%.
 FAMOUS_RESERVE: tuple[str, ...] = (

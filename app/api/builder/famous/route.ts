@@ -19,24 +19,31 @@ async function withStockCopy(data: FamousListResult): Promise<FamousListResult> 
   ]);
   const { stocks } = await withLivePrices(stocksRaw);
   const byTicker = new Map(stocks.map((s) => [s.ticker, s]));
+  const picks = data.picks.map((p) => {
+    const s = byTicker.get(p.symbol);
+    const blurb = blurbs.get(p.symbol);
+    const upside =
+      typeof s?.upsidePct === "number" ? s.upsidePct : p.upside_pct;
+    const eligible =
+      typeof upside === "number" && Number.isFinite(upside) && upside >= 20;
+    return {
+      ...p,
+      eligible,
+      reason: eligible ? null : p.reason ?? "below_min_upside_or_disqualified",
+      name: p.name ?? s?.name,
+      business: blurb?.headline ?? p.business ?? s?.business,
+      reasoning: blurb?.entry ?? p.reasoning ?? s?.reasoning ?? undefined,
+      numbers: blurb?.numbers ?? p.numbers ?? s?.numbers,
+      levels: s?.levels ?? p.levels,
+      price: s?.price ?? p.price,
+      upside_pct: upside,
+      fair_value: s?.fairValue ?? p.fair_value,
+    };
+  });
   return {
     ...data,
-    picks: data.picks.map((p) => {
-      const s = byTicker.get(p.symbol);
-      const blurb = blurbs.get(p.symbol);
-      return {
-        ...p,
-        name: p.name ?? s?.name,
-        business: blurb?.headline ?? p.business ?? s?.business,
-        reasoning:
-          blurb?.entry ?? p.reasoning ?? s?.reasoning ?? undefined,
-        numbers: blurb?.numbers ?? p.numbers ?? s?.numbers,
-        levels: s?.levels ?? p.levels,
-        price: s?.price ?? p.price,
-        upside_pct:
-          typeof s?.upsidePct === "number" ? s.upsidePct : p.upside_pct,
-      };
-    }),
+    picks,
+    eligible: picks.filter((p) => p.eligible).map((p) => p.symbol),
   };
 }
 
