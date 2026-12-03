@@ -9,7 +9,9 @@ import {
 export const MIN_USER_PICKS = 1;
 export const MAX_USER_PICKS = 4;
 export const MAX_HOLDINGS = 12;
-/** Mock-only floor; real Builder uses 35% for fillers / 20% for famous picks. */
+/** Famous BUILD wall: desk/live upside vs fair value must be at least this. */
+export const FAMOUS_MIN_UPSIDE_PCT = 15;
+/** Mock-only floor; real Builder uses 35% for fillers / 15% for famous picks. */
 export const MIN_UPSIDE_PCT = 15;
 const TARGET_BETA = 1.0;
 

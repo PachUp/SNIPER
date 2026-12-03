@@ -89,7 +89,7 @@ Minimal, just-in-time help: a few key tooltips at first use (e.g. what “Buy ar
 A single clickable BUILD with the tagline: “Create a smart stock portfolio in under a minute. No experience needed.” Signed-in users with an existing portfolio also see “SEE MY PORTFOLIO →”.
 
 3.1.2 Pick primary stocks (Built)
-The user picks **1–4 famous stocks** from the Builder shortlist (household names with model upside ≥ 20% today). Each card shows ticker, sector/industry, growth potential (%), and a plain-language risk level. Stocks below the bar are shown as “not eligible today.” Free search across the full universe is not offered.
+The user picks **1–4 famous stocks** from the Builder shortlist (household names with model upside ≥ 15% today). Each card shows ticker, sector/industry, growth potential (%), and a plain-language risk level. Stocks below the bar are shown as “not eligible today.” Free search across the full universe is not offered.
 
 3.1.3 Generate two portfolio options (Proposed)
 After the picks (and risk quiz), SNIPER builds two complete 12-stock portfolios — both include the user’s primary picks and both fit the user’s risk profile — that differ in exposure. Presented side-by-side with key differences, for example:

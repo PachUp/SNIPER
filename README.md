@@ -64,7 +64,7 @@ See also [`valuation/README.md`](valuation/README.md).
 ## User flow
 
 1. Landing page shows a single clickable **BUILD**.
-2. `/build` — pick **1–4** famous stocks (eligible when model upside ≥ 20%).
+2. `/build` — pick **1–4** famous stocks (eligible when model upside ≥ 15%).
 3. Builder completes up to 12 holdings (β band 0.5–1.25, fillers ≥ 35% upside)
    and saves the portfolio to `localStorage` (including weight + snapshot fields).
 4. Four tabs:

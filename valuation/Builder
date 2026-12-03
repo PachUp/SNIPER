@@ -2,7 +2,7 @@
 """
 Portfolio builder: maximize model upside with portfolio β kept in 0.5–1.25.
 
-Universe = eligible famous household names (≥20% upside) + all FvIndustries names with model upside ≥ 35%
+Universe = eligible famous household names (≥15% upside) + all FvIndustries names with model upside ≥ 35%
 (beta, upside, price, FV from refreshed industry JSON files).
 
 Modes:
@@ -14,7 +14,7 @@ Modes:
        python3 Builder --pick JPM JNJ LULU --size 12
        python3 Builder --list-famous
 
-Pick mode: choose 1–4 from ``FAMOUS_STOCKS`` (≥20% upside); auto-fill rest from ≥35% universe.
+Pick mode: choose 1–4 from ``FAMOUS_STOCKS`` (≥15% upside); auto-fill rest from ≥35% universe.
 Your picks capped at 10% each; auto-fill gets 5–10% by Sharpe (≥1 → 8–10%, <1 → 5–8%) with β in 0.5–1.25.
 Auto names stay at least 3% below pick weight. Up to 12 names total (your picks + auto-fill); uses only as many as needed.
 """
@@ -57,14 +57,14 @@ FAMOUS_STOCKS: tuple[str, ...] = (
     "DIS", "NKE", "UBER", "T", "CMCSA", "JPM", "JNJ", "SPOT",
     "DASH", "DAL", "LULU", "BA", "LLY", "ALL", "GE", "UNH",
 )
-# Well-known mega-caps kept in pool for when valuations recover above 20%.
+# Well-known mega-caps kept in pool for when valuations recover above 15%.
 FAMOUS_RESERVE: tuple[str, ...] = (
     "MSFT", "GOOG", "AMZN", "META", "NVDA", "TSLA", "KO", "F", "AMD",
     "XOM", "CVX", "COST",
 )
 FAMOUS_CANDIDATES: tuple[str, ...] = FAMOUS_STOCKS + FAMOUS_RESERVE
-FAMOUS_MIN_UPSIDE_PCT = 20.0
-# No exceptions: famous picks must clear the 20% model-FV bar.
+FAMOUS_MIN_UPSIDE_PCT = 15.0
+# No exceptions: famous picks must clear the 15% model-FV bar.
 FAMOUS_UPSIDE_EXCEPTIONS: frozenset[str] = frozenset()
 MAX_MANUAL_PICKS = 4
 MIN_MANUAL_PICKS = 1
@@ -274,7 +274,7 @@ def _upside_weighted_start(
 
 
 def _meets_famous_upside_bar(sym: str, all_stocks: dict[str, Stock]) -> bool:
-    """True if upside ≥ 20%, or ticker is on the explicit exception list."""
+    """True if upside ≥ 15%, or ticker is on the explicit exception list."""
     if sym in FAMOUS_UPSIDE_EXCEPTIONS:
         return sym in all_stocks
     s = all_stocks.get(sym)
@@ -293,7 +293,7 @@ def famous_eligible_symbols(all_stocks: dict[str, Stock]) -> tuple[str, ...]:
 
 
 def famous_manual_pick_symbols(all_stocks: dict[str, Stock]) -> tuple[str, ...]:
-    """The 16 ``FAMOUS_STOCKS`` that currently meet the ≥20% upside manual-pick bar (or exception)."""
+    """The 16 ``FAMOUS_STOCKS`` that currently meet the ≥15% upside manual-pick bar."""
     return tuple(
         sym
         for sym in FAMOUS_STOCKS
@@ -1803,7 +1803,7 @@ def main() -> None:
         "--pick",
         nargs="+",
         default=None,
-        help="1–4 tickers from famous stocks (≥20% upside); Builder fills remaining slots to 12 total",
+        help="1–4 tickers from famous stocks (≥15% upside); Builder fills remaining slots to 12 total",
     )
     ap.add_argument(
         "--overrides-file",

@@ -276,7 +276,7 @@ export default function BuildPage() {
       <p className="mt-2 max-w-2xl text-sm leading-relaxed text-terminal-muted">
         {t("build.subtitle", {
           max: MAX_USER_PICKS,
-          minUpside: famous?.famous_min_upside_pct ?? 20,
+          minUpside: famous?.famous_min_upside_pct ?? 15,
         })}
       </p>
       {picked.length < MIN_USER_PICKS ? (

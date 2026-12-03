@@ -67,9 +67,10 @@ export default function FamousEditor() {
   return (
     <div>
       <p className="mb-4 text-xs text-terminal-muted">
-        Tickers shown on the public Build screen for user picks (1–4). Auto-fill
-        still draws from the full catalog / valuation universe. Saving also
-        creates missing tickers in LEVELS so you can set EP / TP / SL.
+        Tickers shown on the public Build screen for user picks (1–4). Only
+        names with 15%+ upside versus fair value stay pickable. Auto-fill still
+        draws from the full catalog / valuation universe. Saving also creates
+        missing tickers in LEVELS so you can set EP / TP / SL.
       </p>
 
       {error && (

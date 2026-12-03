@@ -7,6 +7,7 @@ import type { FamousListResult } from "@/lib/builder/map";
 import { loadCompanyBlurbs } from "@/lib/builder/blurbs";
 import { loadFamousSymbols } from "@/lib/builder/famousList";
 import { withLivePrices } from "@/lib/stocks/withLivePrices";
+import { FAMOUS_MIN_UPSIDE_PCT } from "@/lib/portfolio";
 
 export const dynamic = "force-dynamic";
 export const revalidate = 0;
@@ -22,10 +23,21 @@ async function withStockCopy(data: FamousListResult): Promise<FamousListResult> 
   const picks = data.picks.map((p) => {
     const s = byTicker.get(p.symbol);
     const blurb = blurbs.get(p.symbol);
+    const price = s?.price ?? p.price;
+    const fairValue = s?.fairValue ?? p.fair_value;
     const upside =
-      typeof s?.upsidePct === "number" ? s.upsidePct : p.upside_pct;
+      typeof price === "number" &&
+      typeof fairValue === "number" &&
+      price > 0 &&
+      fairValue > 0
+        ? ((fairValue - price) / price) * 100
+        : typeof s?.upsidePct === "number"
+          ? s.upsidePct
+          : p.upside_pct;
     const eligible =
-      typeof upside === "number" && Number.isFinite(upside) && upside >= 20;
+      typeof upside === "number" &&
+      Number.isFinite(upside) &&
+      upside >= FAMOUS_MIN_UPSIDE_PCT;
     return {
       ...p,
       eligible,
@@ -44,6 +56,7 @@ async function withStockCopy(data: FamousListResult): Promise<FamousListResult> 
     ...data,
     picks,
     eligible: picks.filter((p) => p.eligible).map((p) => p.symbol),
+    famous_min_upside_pct: FAMOUS_MIN_UPSIDE_PCT,
   };
 }
 

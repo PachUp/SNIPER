@@ -1,10 +1,18 @@
 import type { Stock } from "@/lib/types";
 import type { FamousListResult } from "@/lib/builder/map";
+import { FAMOUS_MIN_UPSIDE_PCT } from "@/lib/portfolio";
 
-/** Famous picks must clear the 20% model-FV bar — no exceptions. */
+/** Famous picks must clear the 15% model-FV bar — no exceptions. */
 export const FAMOUS_UPSIDE_EXCEPTIONS = new Set<string>();
 
-const FAMOUS_MIN_UPSIDE_PCT = 20;
+export { FAMOUS_MIN_UPSIDE_PCT };
+
+function famousUpsidePct(s: Stock): number {
+  if (s.price > 0 && s.fairValue > 0) {
+    return ((s.fairValue - s.price) / s.price) * 100;
+  }
+  return s.upsidePct;
+}
 
 function isFamousEligible(symbol: string, upsidePct: number): boolean {
   if (FAMOUS_UPSIDE_EXCEPTIONS.has(symbol.toUpperCase())) return true;
@@ -22,7 +30,8 @@ export function FAMOUS_MOCK(
     if (!s) {
       return { symbol, eligible: false, reason: "not_in_mock" as const };
     }
-    const eligible = isFamousEligible(symbol, s.upsidePct);
+    const upside = famousUpsidePct(s);
+    const eligible = isFamousEligible(symbol, upside);
     return {
       symbol,
       eligible,
@@ -30,7 +39,7 @@ export function FAMOUS_MOCK(
       reasoning: s.reasoning,
       business: s.business,
       beta: s.beta,
-      upside_pct: s.upsidePct,
+      upside_pct: upside,
       price: s.price,
       fair_value: s.fairValue,
       industry: s.sector,
